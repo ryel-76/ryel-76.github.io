@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rR星每日大赛入口mrds_每日电竞赛程与报名_赛事资讯平台</title>
+<meta name="description" content="rR星每日大赛入口mrds是每日电竞赛事信息平台，提供报名入口、赛程安排、奖励规则、参赛指南与实时战报，助你快速进入每日大赛并了解最新资讯。">
+<meta name="keywords" content="rR星每日大赛入口mrds,rR星每日大赛,每日大赛入口,电竞每日赛程">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="rR星每日大赛入口mrds_每日电竞赛程与报名_赛事资讯平台">
+<meta property="og:description" content="每日电竞赛事信息平台，提供rR星每日大赛入口mrds、赛程、奖励与参赛指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4fd6;
+  --brand-dark:#1d339a;
+  --accent:#e8642b;
+  --accent-soft:#fdeee6;
+  --ink:#1c2440;
+  --muted:#5a6280;
+  --line:#dfe3f0;
+  --bg:#f4f6fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(28,36,64,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.2em}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.6vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3.2vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:.5em;top:.5em;border-radius:8px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.2px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg);color:var(--brand-dark);outline:none}
+.nav a.is-active{color:var(--brand-dark);background:#e9edfd;font-weight:600}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#233a9e 0%,#2f4fd6 46%,#4a66e0 100%);
+  color:#fff;
+  padding:clamp(2.4rem,7vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(232,100,43,.35),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero p{color:#e7ebff;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,100,43,.35)}
+.btn-primary:hover{background:#d4551f;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1.05rem;color:#fff;margin-bottom:.8rem}
+.hero-panel dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem .9rem;margin:0;font-size:.9rem}
+.hero-panel dt{color:#c9d3ff}
+.hero-panel dd{margin:0;color:#fff;font-weight:600}
+.hero-panel .note{font-size:.8rem;color:#c9d3ff;margin:.9rem 0 0}
+
+/* sections */
+section{padding:clamp(2.2rem,5.6vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.1em;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(28,36,64,.12);border-color:#c9d3f7}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--accent-soft);color:#b34512;padding:.16rem .6rem;border-radius:99px;margin-bottom:.6rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card .meta{font-size:.8rem;color:var(--muted);margin-top:.8rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* schedule list */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.1rem;
+}
+.filter-bar label{font-weight:600;font-size:.92rem;color:var(--ink)}
+.filter-bar input,.filter-bar select{
+  font:inherit;font-size:.92rem;padding:.5rem .7rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus,.filter-bar select:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.schedule{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.schedule li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  display:grid;grid-template-columns:7.2rem 1fr auto;gap:.9rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.schedule li:hover{border-color:#c2cdf6;box-shadow:0 8px 20px rgba(28,36,64,.08)}
+.schedule .time{font-weight:800;color:var(--brand-dark);font-size:.95rem}
+.schedule .title{font-weight:600}
+.schedule .sub{color:var(--muted);font-size:.85rem}
+.schedule .state{
+  font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:99px;
+  background:#e9edfd;color:var(--brand-dark);white-space:nowrap;
+}
+.schedule .state.live{background:#e6f7ef;color:var(--ok)}
+.schedule .state.done{background:#f0f1f5;color:#6b7391}
+.empty{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+.empty.show{display:block}
+
+/* guide split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.steps{list-style:none;counter-reset:s;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.steps li{
+  counter-increment:s;display:grid;grid-template-columns:2rem 1fr;gap:.7rem;align-items:start;
+  font-size:.94rem;color:var(--muted);
+}
+.steps li::before{
+  content:counter(s);width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.82rem;
+  display:grid;place-items:center;
+}
+.steps li b{color:var(--ink)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#c2cdf6}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:8px}
+.faq .answer{padding:0 0 1rem;color:var(--muted);font-size:.93rem}
+
+/* interaction card */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;
+}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.4rem;font:inherit;font-size:.86rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.4rem .9rem;cursor:pointer;
+  color:var(--muted);transition:background .2s,color .2s,border-color .2s,transform .16s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.chip-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip-btn.is-liked{background:#e9edfd;border-color:#b9c5f5;color:var(--brand-dark)}
+.chip-btn.is-saved{background:#fff2e9;border-color:#f3c6ab;color:#b34512}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#18224a;color:#c8cfea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h2{font-size:1rem;color:#fff;margin-bottom:.7rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa4c9;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#18224a;color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(24,34,74,.55);display:none;
+  place-items:center;padding:1rem;z-index:90;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;padding:1.4rem;width:min(520px,100%);
+  max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-panel h2{font-size:1.15rem}
+.modal-panel p{color:var(--muted);font-size:.93rem}
+.modal-panel input,.modal-panel textarea{
+  width:100%;font:inherit;font-size:.92rem;padding:.55rem .7rem;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:.8rem;
+}
+.modal-panel input:focus,.modal-panel textarea:focus{outline:2px solid var(--brand);outline-offset:1px}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions .btn{font-size:.9rem;padding:.55rem 1rem}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark)}
+.btn-line{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-dark)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,79,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .schedule li{grid-template-columns:1fr;gap:.35rem}
+  .schedule .state{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"rR星每日大赛入口mrds",
+  "alternateName":"rR星每日大赛",
+  "url":"https://example.com/rrstar-daily",
+  "description":"rR星每日大赛入口mrds是每日电竞赛事信息平台，提供报名入口、赛程安排、奖励规则与参赛指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"rR星每日大赛入口mrds",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/rrstar-daily?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>rR星每日大赛入口mrds</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="is-active">赛事概览</a></li>
+        <li><a href="#schedule">每日赛程</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">每日电竞赛事信息平台</span>
+        <h1>rR星每日大赛入口mrds</h1>
+        <p>这里汇总 rR星每日大赛入口mrds 的当日赛程、报名通道与奖励规则。无论你是初次参赛的新手，还是长期跟车的资深玩家，都能在同一个页面完成查赛程、看规则、定闹钟的全部动作。</p>
+        <p>每日大赛按项目分区进行，赛程在每个自然日早间更新，报名窗口与开赛时间同步公示，避免错过关键节点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+          <button class="btn btn-ghost" id="openSignup" type="button">赛事咨询入口</button>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="今日速览">
+        <h2>今日速览</h2>
+        <dl>
+          <dt>更新日期</dt><dd>2026年12月24日</dd>
+          <dt>今日场次</dt><dd>6 场（含 2 场直播赛）</dd>
+          <dt>报名截止</dt><dd>每场开赛前 20 分钟</dd>
+          <dt>报名方式</dt><dd>站内筛选后按场次提交</dd>
+          <dt>结果公示</dt><dd>赛后 2 小时内</dd>
+        </dl>
+        <p class="note">以上信息按日滚动，赛程调整会在资讯区第一时间说明。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">赛事概览</span>
+        <h2>每日大赛的三个核心板块</h2>
+        <p>rR星每日大赛入口mrds 把一天的比赛拆成清晰的三个层次：技巧对抗、团队配合与新人试炼。不同层次的赛制、时长与奖励各不相同，你可以按自己的时间和水平选择。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">技巧对抗</span>
+          <h3>单人快节奏赛</h3>
+          <p>单场约 15 分钟，强调操作精度与临场判断。赛程集中在午后时段，适合利用碎片时间参赛，每日三场连续开放。</p>
+          <div class="meta"><span>场次：每日 3 场</span><span>时长：约 15 分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">团队配合</span>
+          <h3>固定队伍排位赛</h3>
+          <p>以 5 人固定队为单位，赛制围绕战术执行与沟通效率展开。晚场时段进行，赛后有完整回放与数据统计，便于复盘。</p>
+          <div class="meta"><span>场次：每日 2 场</span><span>时长：约 40 分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">新人试炼</span>
+          <h3>新手友好训练赛</h3>
+          <p>取消排名压力，注重规则讲解与基础训练。每天上午固定开放，赛前有十分钟的规则说明环节，适合第一次接触每日大赛的玩家。</p>
+          <div class="meta"><span>场次：每日 1 场</span><span>时长：约 25 分钟</span></div>
+        </article>
+      </div>
+      <div class="stats" aria-label="平台数据">
+        <div class="stat"><strong>6</strong><span>每日固定场次</span></div>
+        <div class="stat"><strong>12</strong><span>支持比赛项目</span></div>
+        <div class="stat"><strong>2h</strong><span>成绩公示时长</span></div>
+        <div class="stat"><strong>24h</strong><span>赛程持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">每日赛程</span>
+        <h2>今日 rR星每日大赛入口mrds 赛程表</h2>
+        <p>用下方筛选框按项目或状态快速定位场次。输入关键词后列表会即时过滤，帮助你更快找到适合自己的比赛时间。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="scheduleSearch">搜索场次</label>
+        <input id="scheduleSearch" type="search" placeholder="输入项目或赛制名称" autocomplete="off">
+        <label for="scheduleState">状态</label>
+        <select id="scheduleState">
+          <option value="all">全部状态</option>
+          <option value="open">报名中</option>
+          <option value="live">进行中</option>
+          <option value="done">已结束</option>
+        </select>
+        <span class="sub" id="scheduleCount" aria-live="polite" style="color:var(--muted);font-size:.86rem;"></span>
+      </div>
+
+      <ul class="schedule" id="scheduleList">
+        <li data-state="open" data-key="新人试炼 训练赛">
+          <span class="time">09:30</span>
+          <div>
+            <div class="title">新人试炼 · 基础训练赛</div>
+            <div class="sub">赛前有规则说明环节，适合首次参赛玩家</div>
+          </div>
+          <span class="state">报名中</span>
+        </li>
+        <li data-state="open" data-key="技巧对抗 单人快节奏赛">
+          <span class="time">13:00</span>
+          <div>
+            <div class="title">技巧对抗 · 单人快节奏赛 第一场</div>
+            <div class="sub">15 分钟单局决胜，强调操作与判断</div>
+          </div>
+          <span class="state">报名中</span>
+        </li>
+        <li data-state="live" data-key="技巧对抗 单人快节奏赛">
+          <span class="time">14:30</span>
+          <div>
+            <div class="title">技巧对抗 · 单人快节奏赛 第二场</div>
+            <div class="sub">直播赛，赛后公开回放与数据面板</div>
+          </div>
+          <span class="state live">进行中</span>
+        </li>
+        <li data-state="open" data-key="团队配合 固定队伍排位赛">
+          <span class="time">19:00</span>
+          <div>
+            <div class="title">团队配合 · 固定队伍排位赛 第一轮</div>
+            <div class="sub">5 人固定队，围绕战术执行与沟通展开</div>
+          </div>
+          <span class="state">报名中</span>
+        </li>
+        <li data-state="open" data-key="团队配合 固定队伍排位赛">
+          <span class="time">20:30</span>
+          <div>
+            <div class="title">团队配合 · 固定队伍排位赛 第二轮</div>
+            <div class="sub">晚场焦点战，直播赛同步开放观赛</div>
+          </div>
+          <span class="state">报名中</span>
+        </li>
+        <li data-state="done" data-key="技巧对抗 预热场">
+          <span class="time">11:00</span>
+          <div>
+            <div class="title">技巧对抗 · 预热场</div>
+            <div class="sub">成绩与回放已公示，可在资讯区查看</div>
+          </div>
+          <span class="state done">已结束</span>
+        </li>
+      </ul>
+      <p class="empty" id="scheduleEmpty">没有找到匹配的场次，请更换关键词或切换状态后重试。</p>
+
+      <div class="interact">
+        <button class="chip-btn" id="likeBtn" type="button" aria-pressed="false">👍 今日赛程有帮助 <span id="likeCount">128</span></button>
+        <button class="chip-btn" id="saveBtn" type="button" aria-pressed="false">⭐ 收藏赛程</button>
+        <button class="chip-btn" id="copyBtn" type="button">🔗 复制分享链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">参赛指南</span>
+        <h2>从入口到开赛，四步完成参赛</h2>
+        <p>不少玩家第一次找到 rR星每日大赛入口mrds 后并不知道接下来该做什么。这里把整个流程拆成四步，照着做即可顺利进入赛场。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>赛前准备要点</h3>
+          <p>每日大赛的报名窗口通常比开赛时间提前开放，越早提交越容易排到理想场次。建议在查看赛程后立即确认当日时间安排，并在开赛前十分钟完成设备与网络检查。</p>
+          <p>团队赛需要提前确认队伍成员，避免临时凑人影响配合。新人试炼赛不设门槛，但对规则说明环节建议全程参与，这样能显著减少无效操作。</p>
+          <ol class="steps">
+            <li><b>查看赛程：</b>在赛程表筛选当日场次，确认时间与赛制。</li>
+            <li><b>提交报名：</b>按场次提交参赛信息，留意截止时间提示。</li>
+            <li><b>核对信息：</b>开赛前十分钟确认设备、网络与队伍名单。</li>
+            <li><b>查看结果：</b>赛后两小时内查看成绩公示与回放数据。</li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" alt="玩家在显示器前准备参加 rR星每日大赛入口mrds 每日电竞赛事" loading="lazy" width="1200" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">赛事资讯</span>
+        <h2>规则调整与赛况追踪</h2>
+        <p>每日大赛维持稳定赛制，但会根据参赛人数与前一日反馈进行细节微调。以下内容为近期更新记录，供参赛前快速核对。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">规则更新</span>
+          <h3>团队赛报名截止时间提前</h3>
+          <p>自本周起，固定队伍排位赛的报名截止时间由开赛前 10 分钟调整为开赛前 20 分钟，以便完成队伍名单核对与赛房分配。</p>
+          <div class="meta"><span>2026-12-22</span><span>适用：团队配合</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">赛况</span>
+          <h3>新人试炼赛参与人数创新高</h3>
+          <p>昨日新人试炼赛同时报名人数达到阶段新高，规则说明环节延长至十分钟。今日继续保留该安排，并在赛前公布要点摘要。</p>
+          <div class="meta"><span>2026-12-23</span><span>适用：新人试炼</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">回放</span>
+          <h3>单人快节奏赛数据面板上线</h3>
+          <p>单人项目新增逐局数据面板，包含操作时长分布与失误节点标注。赛后两小时内随成绩一并公开，方便针对性复盘。</p>
+          <div class="meta"><span>2026-12-23</span><span>适用：技巧对抗</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">提示</span>
+          <h3>晚间高峰时段建议提前到场</h3>
+          <p>晚场两轮排位赛之间仅间隔 90 分钟，建议队伍提前完成沟通与设备检查，避免因临时调整影响开赛节奏。</p>
+          <div class="meta"><span>2026-12-24</span><span>适用：晚间场次</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于每日大赛入口与参赛的常见疑问</h2>
+        <p>以下问题按提问频率整理，点击即可展开查看。若仍无法解决，可通过页脚的联系方式进一步咨询。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>每天什么时候更新赛程？</summary>
+          <div class="answer">赛程在每日早间统一更新，覆盖当日全部场次的时间、赛制与状态。如有临时调整，会在赛事资讯区补充说明，建议参赛前再次确认。</div>
+        </details>
+        <details>
+          <summary>报名之后还能更换场次吗？</summary>
+          <div class="answer">在对应场次报名截止之前可以调整所报场次；截止之后名额与赛房已经分配，不再支持更换。请务必留意报名截止时间的提示。</div>
+        </details>
+        <details>
+          <summary>新人试炼赛需要提前准备什么？</summary>
+          <div class="answer">不需要额外准备材料，只需在开赛前十分钟到场即可。建议完整听完规则说明，并提前测试设备与网络连接，避免影响参赛体验。</div>
+        </details>
+        <details>
+          <summary>比赛结果多久公布？在哪里查看？</summary>
+          <div class="answer">成绩在赛后两小时内公示，单人项目的逐局数据与团队赛的回放一并更新，可在赛事资讯区与赛程表的状态栏中查看。</div>
+        </details>
+        <details>
+          <summary>团队赛不满五人可以参加吗？</summary>
+          <div class="answer">团队赛按五人固定队伍进行，人数不足无法开赛。建议提前确认队伍名单，避免开赛前临时补人导致赛房分配异常。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>rR星每日大赛入口mrds</h2>
+        <p style="font-size:.92rem;color:#a9b3d6;max-width:30em;">聚合每日电竞赛事入口、赛程安排与规则说明，帮助玩家在一个页面内完成查询、报名与复盘。</p>
+      </div>
+      <div>
+        <h2>页面导航</h2>
+        <ul>
+          <li><a href="#overview">赛事概览</a></li>
+          <li><a href="#schedule">每日赛程</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>帮助与反馈</h2>
+        <ul>
+          <li><a href="#faq">规则疑问解答</a></li>
+          <li><a href="#schedule">查询当日场次</a></li>
+          <li><a href="#guide">查看参赛流程</a></li>
+          <li><button class="chip-btn" id="reportBtn" type="button" style="margin-top:.4rem;">提交问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 rR星每日大赛入口mrds · 每日电竞赛事信息平台</span>
+      <span>内容与赛程每日滚动更新，请以页面最新公示为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal-panel">
+    <h2 id="signupTitle">赛事咨询入口</h2>
+    <p>留下你的项目偏好与常用时段，我们会把匹配的每日场次与报名提醒整理后反馈给你。</p>
+    <label for="signupName" style="font-size:.9rem;font-weight:600;">称呼</label>
+    <input id="signupName" type="text" placeholder="例如：阿星" autocomplete="off">
+    <label for="signupNote" style="font-size:.9rem;font-weight:600;">想参加的场次</label>
+    <textarea id="signupNote" rows="3" placeholder="例如：晚间团队排位赛，可提前 30 分钟到场"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" data-close="signupModal">取消</button>
+      <button class="btn btn-solid" id="submitSignup" type="button">提交咨询</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h2 id="reportTitle">问题反馈</h2>
+    <p>如果赛程信息有误或入口描述不清，欢迎反馈，我们会尽快核对并更新页面。</p>
+    <label for="reportText" style="font-size:.9rem;font-weight:600;">问题描述</label>
+    <textarea id="reportText" rows="3" placeholder="请说明具体场次与问题现象"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" data-close="reportModal">取消</button>
+      <button class="btn btn-solid" id="submitReport" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      document.querySelectorAll('.nav a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 赛程筛选 */
+  var search = document.getElementById('scheduleSearch');
+  var stateSel = document.getElementById('scheduleState');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#scheduleList li'));
+  var empty = document.getElementById('scheduleEmpty');
+  var countEl = document.getElementById('scheduleCount');
+
+  function filterSchedule(){
+    var q = search.value.trim().toLowerCase();
+    var st = stateSel.value;
+    var shown = 0;
+    items.forEach(function(li){
+      var key = (li.getAttribute('data-key') || '').toLowerCase();
+      var state = li.getAttribute('data-state');
+      var okText = !q || key.indexOf(q) > -1 || li.textContent.toLowerCase().indexOf(q) > -1;
+      var okState = (st === 'all') || (state === st);
+      var visible = okText && okState;
+      li.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    countEl.textContent = '共显示 ' + shown + ' / ' + items.length + ' 场';
+  }
+  search.addEventListener('input', filterSchedule);
+  stateSel.addEventListener('change', filterSchedule);
+  filterSchedule();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('is-liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '已记录你的认可' : '已取消认可');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('is-saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏赛程' : '⭐ 收藏赛程';
+    toast(saved ? '赛程已收藏，可稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = location.href.split('#')[0] + '#schedule';
+    var done = function(){ toast('分享链接已复制'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(done).catch(function(){
+        toast('当前浏览器不支持自动复制，请手动复制地址栏');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('open');
+    var f = document.querySelector('#' + id + ' input, #' + id + ' textarea');
+    if(f) f.focus();
+  }
+  function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+
+  document.getElementById('openSignup').addEventListener('click', function(){ openModal('signupModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m.id); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  document.getElementById('submitSignup').addEventListener('click', function(){
+    var name = document.getElementById('signupName').value.trim();
+    if(!name){ toast('请先填写称呼'); return; }
+    closeModal('signupModal');
+    document.getElementById('signupName').value = '';
+    document.getElementById('signupNote').value = '';
+    toast('咨询已提交，我们将按你的时段整理场次');
+  });
+
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){ toast('请填写问题描述'); return; }
+    closeModal('reportModal');
+    document.getElementById('reportText').value = '';
+    toast('反馈已收到，感谢你的核对');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
